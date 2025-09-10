@@ -1,3 +1,6 @@
-# Bienvenido a la Wiki del respositorio del curso de Git y GitHub
+## Bienvenido a la Wiki del repositorio del curso de Git y GitHub
 
 Espero te este gustando el curso c:
+
+### Instalación
+[instalación](Instalación)
