@@ -3,4 +3,4 @@
 Espero te este gustando el curso c:
 
 ### Instalación
-[instalación](Instalación)
+[instalacion](Instalación)
