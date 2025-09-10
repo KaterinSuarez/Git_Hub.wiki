@@ -6,3 +6,5 @@ Espero te este gustando el curso c:
 [instalacion](Instalación)
 
 [asdfasd](Instalación)
+
+[URL](https://github.com/KaterinSuarez/Git_Hub/wiki/Instalaci%C3%B3n)
