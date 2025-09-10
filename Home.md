@@ -3,7 +3,7 @@
 Espero te este gustando el curso c:
 
 ### Instalación
-[instAlacion](instalacion)
+[instAlacion](instalacióN)
 
 [asdfasd](Instalación)
 
