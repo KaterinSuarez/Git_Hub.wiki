@@ -1,8 +1,6 @@
 ### Así se instala.
-
 1)
-2)
-3)npm install
-4)apt-get install Git_GitHub
+2) npm install
+3) apt-get install Git_GitHub
 
 Espero te haya gustado
